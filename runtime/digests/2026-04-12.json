@@ -1,0 +1,58 @@
+{
+  "date": "2026-04-12",
+  "generatedAt": "2026-04-12T09:54:09.566Z",
+  "snapshotGeneratedAt": "2026-04-12T09:54:09.563Z",
+  "sessions": {
+    "total": 596,
+    "byState": {
+      "running": 15,
+      "idle": 409,
+      "error": 172
+    }
+  },
+  "usage": {
+    "statuses": 596,
+    "totalTokensIn": 72022073,
+    "totalTokensOut": 1060297,
+    "totalCost": 0
+  },
+  "approvals": {
+    "total": 0,
+    "pending": 0,
+    "approved": 0,
+    "denied": 0,
+    "unknown": 0
+  },
+  "projects": {
+    "total": 0,
+    "byStatus": {}
+  },
+  "tasks": {
+    "total": 0,
+    "todo": 0,
+    "inProgress": 0,
+    "blocked": 0,
+    "done": 0,
+    "dueNow": 0
+  },
+  "budgets": {
+    "total": 0,
+    "ok": 0,
+    "warn": 0,
+    "over": 0
+  },
+  "alerts": [],
+  "exceptions": {
+    "counts": {
+      "blocked": 0,
+      "errors": 0,
+      "pendingApprovals": 0,
+      "overBudget": 0,
+      "tasksDue": 0,
+      "info": 0,
+      "warn": 0,
+      "actionRequired": 0
+    },
+    "topItems": []
+  }
+}

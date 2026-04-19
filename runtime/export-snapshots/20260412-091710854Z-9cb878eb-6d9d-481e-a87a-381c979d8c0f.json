@@ -1,0 +1,3631 @@
+{
+  "ok": true,
+  "schemaVersion": "phase-9",
+  "source": "api",
+  "requestId": "9cb878eb-6d9d-481e-a87a-381c979d8c0f",
+  "exportedAt": "2026-04-12T09:17:10.842Z",
+  "snapshotGeneratedAt": "2026-04-12T09:14:31.188Z",
+  "sessions": [
+    {
+      "sessionKey": "agent:dev-hephaestus:feishu:group:oc_8d08915f63f4990a761c213ad691cec9",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-12T09:12:48.626Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:main",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-12T08:24:56.939Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-12T08:24:46.307Z",
+      "state": "running"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:19ea7d06-009f-4891-a57b-3954304fee61",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-12T08:24:46.307Z",
+      "state": "running"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:23d0489f-2914-48dc-8b96-d624121a23ec",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-12T07:24:45.677Z",
+      "state": "running"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fba7d483-d59b-4fae-9983-ec76319ca43a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-12T06:24:45.361Z",
+      "state": "running"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9861e759-65b6-4cc0-9c11-500fb8b8dab4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-12T04:16:56.332Z",
+      "state": "running"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:81659dae-2df5-4c32-93af-89de728bf616",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-12T02:17:03.306Z",
+      "state": "running"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:cd9bcec5-a2ec-47b6-84d3-5695967c69c6",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T23:49:54.606Z",
+      "state": "running"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3c358db6-225f-40b9-a3bb-705b84851592",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T20:55:07.445Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e556b78c-6a23-4519-a729-c37d46f800a5",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T19:55:06.219Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4d6fb328-83f8-4de6-8c01-ae9b7548fa37",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T18:55:06.208Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9f60bc5e-0dc0-4c0e-9ffb-21c17432cde1",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T17:55:06.207Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b8266ba6-af35-4c4d-b0c2-0655d05bb0c7",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T16:55:06.205Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f38783a0-c249-423c-aba1-b9ed1a75c52d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T15:55:06.201Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a97101e4-1108-4883-adf8-123fc79dc70b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T14:55:06.194Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ef6ed93d-0694-48e8-a0e5-3146743640f2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T13:55:06.187Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3cbe1db6-d75b-4b84-83ff-6ba10db2d21c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T12:55:06.181Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:04a05b83-c99e-40cb-a8e4-545ff60dee05",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T11:55:06.178Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7be98228-8109-4b59-90f7-7de1bedd5129",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T10:55:06.185Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:800aeea2-ca2f-4b8a-ad8b-0d7bef10e79d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T09:55:06.174Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4a3e48d7-2af1-43fd-a367-6c113559ec84",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T08:55:06.164Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:95f764ef-8cb9-4a06-a789-36b3598bbb95",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T07:55:06.161Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e79b7d4a-148d-45b1-a81f-688a67013652",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T06:55:06.157Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:aed2aa71-02d5-4ca8-bb21-dbc83801d877",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T05:55:06.144Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b639c4bf-753b-4d53-b600-682d2b588f9f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T04:55:06.144Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:8a66827e-53b3-4753-a65d-c749d8f56df5",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T03:55:06.130Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:637d33f8-2045-4ddb-a243-083d582f0906",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T02:55:06.126Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b0b5c5f8-f29f-4264-a4d7-11be6b5b9aa7",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T01:55:06.116Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6b839a10-c060-464e-83a1-2f8a8b964c27",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-11T00:55:06.109Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:97d18a8b-4bca-4255-89b6-c22f7e0024a8",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T23:55:06.096Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4b05e556-4ce5-4f17-ba9f-e5ddadffdc16",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T22:55:06.113Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6a32f90a-6e42-4470-9bf6-a1724ba9b7e7",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T21:55:06.089Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:940f2a26-1f35-48f7-b08a-80170c759f01",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T20:55:06.071Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4ebab3fd-7477-4882-823f-924edd7708a2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T19:55:06.051Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c1121d31-49c4-4ed9-aa8f-869ae238e36e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T18:55:06.051Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:a30566ab-9723-4123-baec-1ad2a50ca565",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T18:17:29.204Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:5adb8292-7f37-4671-a73d-5e7742072700",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T18:09:27.089Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:015acd94-74ee-4535-983b-38c992c51f04",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T18:07:27.677Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:86c447e0-5083-476b-9a4c-5c923ccf83a4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T17:55:06.039Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d4bb2c49-4cbe-4234-b542-1ce79c1925b4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T16:55:06.289Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:77abb763-5d51-4e4a-9b20-dcf42d4407c7",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T15:55:05.964Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9e92e4fe-d1c0-4bde-a45a-d0fb564a7833",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T14:55:07.286Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0b3bc0f3-c181-436c-9149-7138e0f676e0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T13:55:04.902Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:c8b73b36-f822-4ae3-a4b0-49bd7f0b3625",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T13:33:21.252Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:233fbd07-183d-45be-a044-d27be323ed14",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T13:14:40.842Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:f17e6d3e-55e5-4a80-86a2-30e751315e5d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T13:10:29.471Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:a2d520c2-c41a-43fd-941c-b5dc296e3652",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T13:10:16.197Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:899d1e9a-0743-43db-9615-fe3b35f29b1f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T13:09:57.321Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:713215ea-b64a-4637-aab7-e732c4da3f05",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T12:55:04.897Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:9d28aca9-864e-49b1-8652-7acd259e7036",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T12:12:05.019Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:c79199d6-35ba-400d-8824-2b003136d72d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T12:05:15.750Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:16607ac9-a7f6-4ada-84e9-f1b0b23e4d7d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T12:03:22.738Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:deb38c4f-27f8-4fac-a670-556b2e745405",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T12:02:54.575Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:a121763c-c534-47d8-b7b9-32b9e38020a0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T11:57:00.790Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:98d0736c-bbab-4690-9e0d-203375f6c714",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T11:55:04.893Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:83d8c2d5-c414-4ff6-8e14-dd5696fb4038",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T11:52:11.090Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:ada7f519-6c31-4d99-bb7d-6d71804de1cc",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T11:51:19.855Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:70256a89-e1b4-48e8-9c07-2a54f9ff4fc1",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T11:46:28.258Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:717cc036-b9dd-4ed7-8f8d-f90a3ea14276",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T11:28:46.682Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:03f167cc-de84-477f-a45b-7d18725d8881",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T11:16:25.449Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:370e038e-8d25-485c-9603-e19204f31267",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T11:11:35.732Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:96d49a78-9bf8-485a-822e-ac73d36e06dd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T11:10:30.374Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:31c3ceeb-1bb4-4b8f-9c83-c792e910a246",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T10:55:04.884Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:882aa7b1-5092-4f33-9b66-73ed8f9686dd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T09:55:04.871Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:cc7ec2fc-eb8e-4b26-8c6f-f6174203f5ae",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T08:55:04.873Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:81eab89a-1174-4de5-96c5-30400afe9d80",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T07:55:04.858Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:191ca216-8153-40ce-b973-b7ebd0269dbd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T06:55:04.857Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:194c41d6-3a8a-4a35-905a-36fe897655f3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T05:55:04.847Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e5109806-83a9-4a22-a964-14b9ed3f4f7e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-10T04:55:04.850Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:97886d4d-4374-41d6-b15d-28caf637a183",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T22:22:14.882Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fe6b207d-8e82-4e2e-b3a2-dd47fdf13301",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T21:22:14.879Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ef1e7cdd-b6fc-4b24-a509-c3305dbe6c5d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T20:22:14.876Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e6e0902d-6e17-4980-ae1d-fe323c6e82bb",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T19:22:14.875Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:84a41592-0e62-43e5-b4bd-b46186296024",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T18:22:14.929Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:eb539cde-197e-4cd7-9b25-2a76301ef835",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T17:22:14.947Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0ce48b2d-7dd0-4fca-a8cf-e641bd779f0f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T16:22:14.806Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b0319098-50e4-44a8-b77c-e1ccecd5eb1b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T15:22:14.880Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1eb61126-8141-4ec3-a271-6ed461e3f4c1",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T14:22:14.766Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b6c26c0f-4049-4d3c-b47f-7979bf86aca9",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T13:22:14.763Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d3ab281f-636c-42f4-b958-da9e5f967a1b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T12:22:14.761Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7d05e7e8-bdcc-4a47-9c5d-3173ce83ad9d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T11:22:14.748Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2966492a-c9d6-459a-9693-c54d5d7f6bce",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T10:22:14.740Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:bd1653b8-cd61-4fd8-9426-acd788ee7e8b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T09:22:14.742Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ec86f1ef-eb64-4dd0-a892-a92086ddeb44",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T08:22:14.734Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fc363bc7-648d-4ffc-a713-0e0989efc4b0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T07:22:14.729Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:74b9a5b7-d39e-4171-9773-fbade74537f3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T06:22:14.728Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:dc95f3fa-5586-4aec-91af-0b65c2e99b11",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T05:22:14.721Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:149b5374-5ed1-44c0-84c3-3ec0eb3fe4f3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T04:22:14.715Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6463a427-fff5-4beb-bb6e-5ce762c116ca",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T03:22:14.714Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4cfe98ec-526f-47b6-8e8f-e685a1d27c4c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T02:22:14.707Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4e5d7df9-bd5a-4b43-86d7-b0f32fbd9f18",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T01:22:14.703Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a8cacc0f-de23-41b2-aa52-f5ae33bbcfdd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-09T00:22:14.699Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ef026772-5523-4a53-9ba7-7ef8c04d0105",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T23:22:14.697Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0654a37f-1d9d-4888-a709-e0bd834dd007",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T22:22:14.693Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:73354ce1-2946-42a8-97c6-49ebad1243f8",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T21:22:14.689Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:85506c72-2cb1-4731-86ed-cf579254cd9a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T20:27:29.539Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:260847fd-4fbc-4768-b5c0-6f491609bafd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T20:22:14.687Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:82426551-eb73-4d20-95e3-ab96569d57e2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T19:29:48.269Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7909ee19-8129-4e23-8992-224200d0a884",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T19:22:14.686Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9cd48196-7306-47c9-8be2-c5b93cfdd8b3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T18:22:14.682Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:8fc5206a-4dea-4f41-9b30-cbbd548b716d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T17:22:14.678Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:8c282cd2-e0e4-4069-8946-e093a52d1a4f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T16:22:14.673Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:17912961-bd64-4eb3-a598-d82fb29479f5",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T15:22:14.675Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:baa3dce7-0f98-43bd-af0e-aec69a7dc302",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T14:22:14.669Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d7e2cc72-6151-4216-b902-2cbf0493a226",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T13:22:14.657Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:4564000f-0afb-4fd5-b3be-0b67557b78d0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T12:33:57.124Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:47eeca80-ecee-4644-b3f8-8051ba084cdd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T12:22:14.653Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6f82713b-6afc-41d9-8722-2034d0361a21",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T11:22:11.750Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:da62e4e8-4270-490f-bf26-ec665dd6536e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T10:22:07.275Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1940ea68-89b9-4de4-9ca5-d06a34c23a34",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T09:22:02.852Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:556010d3-322c-4c81-be83-ec944dc3b008",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T08:21:58.215Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f1e43bf8-fc02-417e-9432-f5bb54c41338",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T07:21:53.910Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:8ed99a4c-ba40-4c8e-9c9f-504e12f7c85c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T06:21:53.906Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9e6b984d-9e3b-4d60-8488-475cba164f57",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T05:21:53.893Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:09599eef-3c45-42c5-8c14-78dfe3fb4efc",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T04:21:53.888Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ca7ca62e-9197-4ec8-8c99-9dd0d727a532",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T03:21:53.885Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6bd69f15-1e0f-4240-ba97-dba6ca124377",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T02:21:53.893Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:39bd49c4-781a-4676-9eba-ebbe078ce413",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T02:10:21.808Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:453c257c-9252-4d05-847e-79900b541af9",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T01:21:53.879Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:11f7ccb7-2fec-4952-ae95-0f0e67dea15c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-08T00:21:53.872Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:018b345d-0567-4b2f-ab8f-9443ad4b3f11",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T23:21:53.871Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:949c44a8-dde0-4c68-8474-8038c38076ad",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T22:21:53.868Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:091ab449-f97d-4277-9dc1-50bfd04e471e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T21:21:53.864Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1d8c071f-6cfa-48c5-ac64-2fdcb28228b2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T20:21:53.861Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2991f451-685a-420e-8623-7e30a0059b6b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T19:21:53.857Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:76f67eaa-fea2-4569-8a93-31dfad879c2b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T18:21:53.853Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:19efa1c4-2fc4-4d4a-95fc-18f048f1db63",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T17:21:53.851Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6622b9ff-e91d-4b28-a5d7-2ae354d041ae",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T16:21:53.849Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c49b85be-3b00-4f46-b85a-419facd15907",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T15:21:53.842Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fe2fb21e-bc76-4945-9c15-af79997d409a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T14:21:53.841Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:37d2f6bc-d4a5-4fda-afaa-1ac1e5aa4272",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T13:21:53.838Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a8a94ed7-f4f9-45f1-b060-b7027ecb4f01",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T12:21:53.830Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:077ca744-ea94-4875-a978-9df1f2de36b3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T11:21:53.827Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a6bda024-c0cb-4a27-9834-59ef917a9572",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T10:21:53.833Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:8a833e8a-2e74-424d-9a4c-3b5a58c00937",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T09:56:50.703Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:700f9603-dc4f-4bb0-ad91-d6c04cccfb71",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T09:21:53.819Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a115e6ee-2778-4cff-b7a3-21788e466c1b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T08:21:53.815Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:adbb72bd-fed3-4f51-9e3f-19a80bb7e77b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T07:21:53.807Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c7da4f0e-f6b9-4f2e-97af-bf758473591d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T06:21:53.803Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:65412cd1-920f-435b-a3d9-13bc9fafd360",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T05:21:53.803Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a82c3b57-b702-4f62-899c-bf188c7679f4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T04:21:53.797Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3b6b56e7-45db-4d99-a013-6f7a86e98775",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T03:21:54.017Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1e5dcda3-fbc2-43a9-9d8d-260739ec6703",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T02:21:53.726Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1c4ae611-2047-4f01-9c76-8fdb498edbae",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T01:21:53.724Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:8c897250-37a9-42c8-bbe9-59ddc5c85d0d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-07T00:21:53.722Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:920f7aad-0dff-4fb8-94f5-1f6a60ec7161",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T23:21:53.718Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6f98df9e-84f9-4a59-a405-cd595c0b67a8",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T22:21:53.717Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fec54cab-c3df-4728-9e5a-1b3da482e847",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T21:21:53.711Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:240326cf-aa88-4a47-b4bb-6869b185265d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T20:21:53.708Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5e44b4df-42cd-4615-ab68-3197ce89bdab",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T19:21:53.696Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b5a5abd0-4052-408a-8baf-698a20a5dc04",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T18:21:53.698Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3dcd103e-f843-4ddf-a987-f04c41e22f24",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T17:21:53.691Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:671493c2-b99b-4687-87ed-243adf8e9c15",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T16:21:53.691Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:c9dec05f-f555-44dd-978b-b085fdf9d29b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T15:46:34.259Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:095125c2-0c38-4358-8f60-6fdd86948097",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T15:46:23.001Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:ee73623e-928c-4acb-86f3-de74ac797707",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T15:44:59.303Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:84349870-7a3b-4ddd-a3b1-5d4b0e031a2d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T15:21:53.672Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6ad4c1ef-fdbb-4840-8a67-748d71b8d552",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T14:21:53.665Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c69a6eac-d18b-49c7-83c1-22d5c0d31471",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T13:21:53.662Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:48f162a0-dd8c-4172-b37e-dff632896104",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T12:21:53.656Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2ff41b9a-1fb7-4aaa-b09b-c21cebf05a79",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T11:21:53.652Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:69e7259c-888c-49e9-81da-2543b8821821",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T10:21:53.642Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:b724ba19-3f31-46f8-acb1-b96817502f7d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T09:49:38.172Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:440ae930-0465-4f43-846d-0d932deb561e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T09:44:25.167Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a792bf1e-c7e6-4c17-b4a9-5ba9406da96b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T09:21:53.633Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:9a0e2c76-af9b-421a-aac2-cad4013e3c7a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T08:33:44.080Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a0106ab9-54bf-4c90-9f6c-7a37c9a266f4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T08:21:53.626Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:3948d515-ef36-445b-947e-632dfc6ab521",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T08:15:25.733Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:1cbd4ecd-79b5-4a48-b350-67c18a15cbdd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T08:12:48.671Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1303db36-7115-4256-8b9e-b1a75f2dccb1",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T07:21:53.615Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:bf657feb-8c87-4fdf-93da-ec86ea217bab",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T06:21:53.548Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:466ba9dd-db2c-44ad-b61d-dd92014ed38d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T05:21:53.472Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d24a1245-f27d-44dc-ad8d-a379ea37cbaf",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T04:21:53.376Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a3918d76-ab0b-42e8-b6de-64aeaa10dbf9",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T03:21:53.279Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7b6f1eec-e84d-4f1b-9ebe-e6cccb5498f0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T02:21:53.224Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:54316d65-776a-4feb-a448-60c8eb7a57d3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T01:21:53.082Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:96f8c211-5619-49b2-8496-79a28d9841b5",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-06T00:21:52.972Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f95156ca-1aee-4fbf-8a2f-ac0efa299d0f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T23:21:52.914Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c37fbd4b-b596-406f-a961-a988842f797f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T22:21:52.769Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:eeaaa677-8ba9-4177-9f92-f35ad7dd476d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T21:21:52.672Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5056df18-5b52-4105-8ce5-abc35f62dec5",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T20:21:52.553Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:27013e17-c43a-43d7-b830-c5e247c9bee9",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T19:53:31.759Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:3d1fd8d7-3f5b-401c-8f35-d5b09d201ad6",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T19:52:48.901Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:71b40ec1-f7fa-483b-9231-8c49f9907dbd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T19:33:51.638Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:86388f7c-57ff-4998-b0d7-e9d06320c936",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T19:31:59.762Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:8a3e83da-06ba-4b62-8aca-937f2b6ad22f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T19:30:23.772Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4fdf18ec-af19-40ab-8af9-345c934546a9",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T19:21:52.494Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:53096199-267f-4972-92da-dc4d6c3d0718",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T19:20:58.537Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:f185d6a9-9341-4307-b111-b8c1514757dc",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T18:53:25.412Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:bdb18db5-6a7b-45cb-b04d-8923dc444632",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T18:40:10.208Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:4a018b7c-73be-425f-90a9-e30de22ac1d9",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T18:37:47.571Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:7fceb85a-51b5-45cd-8a53-88f0cd677c45",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T18:37:13.783Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0bdca08f-80c6-4967-822c-b68099957e24",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T18:21:52.491Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b1a537ba-ecf4-4ce0-b5d3-1b645ef54fc8",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T17:21:52.366Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:65594d0e-4d58-4ee5-a73f-96e8c3cfad33",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T16:21:52.252Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f7677809-6e66-4d0e-8e18-cebefc901b9e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T15:21:52.148Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ac8ea0ac-fd4b-4304-af82-d9c68bab018f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T14:21:52.045Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c2c44fdd-1a81-45fc-bd0f-08c89d6bf2a5",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T13:21:51.841Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:8862cb79-0b53-4a0c-8a41-5e7797d8f167",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T12:50:44.110Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fce1d429-f806-4c01-9994-c2124134abc2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T12:03:43.965Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5c4f894c-51a5-4e2f-85b7-b053aec029fa",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T10:10:54.047Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7ff4d4f0-2090-4a5f-9f3e-0fd2c9a6b7f7",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T09:10:54.113Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ab913db2-ba86-48c0-8af2-b3b1fd3eff54",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T08:10:54.001Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:59c4a31b-0c8f-4754-a1e3-e0e3c4d69343",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T07:10:53.996Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:8e55e8d2-a1d2-43c8-ab66-a361571ef620",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T06:10:53.992Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:a01a9145-f9df-41d1-8b0f-d1d77966e028",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T05:25:31.520Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:d49ccb6e-7473-44fb-a897-907abedfe461",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T05:25:31.235Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4a7de545-db57-4a0f-a811-4de162a10a6f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T05:10:53.972Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ad718c8e-a73f-4151-a181-34cb5246d393",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T04:10:53.964Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9794ef78-6850-4470-aa98-97e037f39dea",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T03:10:53.933Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fc1ba62d-0333-49df-b5a1-15fc10e78e78",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T02:10:53.910Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:610443f9-390e-42c7-8199-745fe98774c2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T01:10:53.896Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5e24491d-af4c-4b5f-82ad-b4e4198367fc",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-05T00:10:53.859Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b4773cfc-d4cf-49ff-b96d-40af9c5f958e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T23:10:53.840Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b8ef20b7-5795-4167-9e96-efb0d6122ac3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T22:10:53.818Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9d83ddbe-d0a7-435c-a9b6-88e223124d22",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T21:10:53.759Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7b136d9d-3ba0-4740-90c7-5c08d8e70279",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T20:10:54.984Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:65fc1ae4-e7c5-4b24-9f48-6dd144728b84",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T15:48:05.175Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7e589951-dcc1-4722-98f1-d0cbfb7ca189",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T14:54:37.181Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f143f5b2-7b14-40b6-b227-09243e49c412",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T13:48:05.169Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9d4dac41-7a8c-4434-bb2c-0afee433663b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T12:54:24.922Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e95d579b-d615-42f2-bfb7-c1dcfd79541f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T11:54:24.899Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d4b0abad-ec33-4627-a21b-abbb1ef40cc9",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T10:48:05.166Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7a48c6f9-3e13-4e09-84ab-2c2f81dfe56d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T09:48:05.146Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:24162e94-1405-4d29-80c2-9a8e8608fb13",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T08:48:05.140Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ccf35943-9665-42da-b3e1-7194116c171f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T07:48:05.206Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e87ee1ce-a169-4bd7-8798-eb6813006673",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T05:43:21.749Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1eeeb454-9635-4f3b-a735-9578baaebb55",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T04:43:21.723Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ac0e15f8-177e-4b6d-acb7-9950242f5426",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T03:43:21.777Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:cdfe9f57-49c7-4cac-9a48-b0d8611a3b65",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T02:43:22.151Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2246bfc0-72cf-41d2-a61f-465083376bf6",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-04T00:24:54.820Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1b20c3f7-6701-4c81-8f1d-715462790b7e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T23:24:54.799Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9e905c59-30a3-46f6-b1ee-c47455246623",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T22:24:54.795Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4b840126-ddec-47a1-a8ad-0a70973f5a47",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T21:24:54.781Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:369d8fee-3866-4780-b283-61d12c79660a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T20:24:54.777Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:58ecb0b0-eed9-4987-a23d-be13f9f28dbd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T19:24:54.772Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:5d02a13b-51cb-4b30-882a-d7c466254e95",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T18:39:48.503Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d11e5a82-3939-4564-87f2-c4a5e55243a2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T18:24:54.756Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6fc3a9ec-09d9-4f13-9bd7-ec230e4d6848",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T17:24:54.742Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9df63fb6-b50b-4ae9-bd17-675f3b9ac37a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T16:24:54.741Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1b45ce87-ca3a-42b4-af94-ab0f20ee7b55",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T15:25:02.816Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e834f5ef-a23d-4f0d-a6d4-e289f7d6ecd8",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T08:06:38.975Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:dbab6508-696c-4188-b061-46154d2893cb",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T07:06:38.966Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:28cffc88-e796-4d8b-950c-403fd8dcc745",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T06:46:46.673Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:59a597fb-7b03-4bc3-bde3-1da5db21882f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T06:06:38.953Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f84e1e39-4ab2-455b-b676-f7a388038233",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T05:06:38.953Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:486a7534-129c-4ac1-9e28-9ea997646002",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T04:06:38.951Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f5f49b85-6212-40c2-a32b-ee0c2c4bad3e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T03:06:38.943Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ff47ca11-d6d0-4647-a2d1-a5934ae29231",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T02:06:38.939Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9595ab30-ee9a-4e2c-ac31-ed1e1b8bca34",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T01:06:38.932Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7f0c1ad4-04a3-4b56-b7c6-d425fe583bf8",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-03T00:06:38.922Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c9019634-d373-4eac-bb08-93a1ba47ffd0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T23:06:38.926Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3c47523b-c90c-41f4-ad49-f90464fdeb97",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T22:06:38.907Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7af145d6-8abd-46b9-b082-7f07207d11db",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T21:06:38.905Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:8b749ab1-7a64-43e8-9004-34767f673980",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T20:06:38.903Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fff83128-6da3-437c-9f3f-a2862f872915",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T19:06:38.903Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:45bae7c0-716b-499e-9e3c-e5bbfca14e8a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T18:06:38.891Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:57ffd9e5-a626-453d-a89e-e4bcd52b75f0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T17:06:38.889Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:43d9ab18-6705-4a55-816c-a21ef3114682",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T16:06:38.885Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:8863acb5-90c9-420f-b189-dc91db322141",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T15:06:38.882Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1616a315-1af3-4155-b905-38cd950dffa9",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T14:06:38.879Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1eaf52e4-e29f-4523-b61e-56388983bfba",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T13:06:38.878Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:95b37d37-070a-46a1-b1d5-a8ed14145a46",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T12:06:38.872Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a409ba79-0b90-4ed1-9f2c-4a516a690dbc",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T11:06:38.869Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d5134b30-fd80-4e57-885f-0f8d8729b507",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T10:06:38.865Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f736699f-3db0-4899-90d6-bce97222a050",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T09:06:38.863Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:58cc79a3-64fc-4f80-9eb4-197ae8002153",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T08:06:38.861Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fbf1cba3-9631-4c9e-9b98-cea4a385be73",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T07:06:38.856Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e2414b82-e0eb-42a8-9c08-d60deafa6ede",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T06:06:38.853Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6bdc64b0-2eae-4c13-a511-25d7b59fa9a9",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T05:03:40.877Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:101f94f8-7851-4416-8e0a-db698606677e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T04:03:44.877Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3d49d1a9-8f6f-4181-ae96-3f8f057bea45",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T02:20:48.435Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2df86bf9-101f-44a6-8add-edcc0016ce5f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T01:20:48.433Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d7223307-aeed-40d4-bd36-e74b49600031",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-02T00:20:48.427Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:bb47729e-cdda-4936-9931-09d6441c2a8b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T23:20:48.423Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2eea8cda-8346-4808-a55a-048264bbc33c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T22:20:48.420Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c68c94c6-1438-46dc-a32e-f1facb64a0a7",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T21:20:48.416Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6fc57134-724f-4962-a242-4fe31e51e11e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T20:20:48.413Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c4505ad8-4425-467d-bd8e-bd8e7ff0cdb9",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T19:20:48.405Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0d0d7b5d-755d-4533-89dd-3f89fd8ee5bf",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T18:20:48.402Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0adfa49c-8cf6-4c4b-ade5-3324bbe64987",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T17:20:48.397Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:668ca670-ea10-4926-8386-53359725ed4c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T16:20:48.393Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e3d48bc4-39ba-4f2e-bd49-f5e98ca2e3dd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T15:20:48.391Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c7b52783-6af1-44dc-91f9-bde1dd275de2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T14:20:48.384Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c52f3110-678c-45e7-8ae0-222ea7323abe",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T13:20:48.380Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:152b4d9d-8762-42b1-899b-436838faa2f8",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T12:20:48.377Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:211ad2bc-06de-4b5c-8804-7b94c4f6891e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T11:20:48.373Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c2a021e4-36ca-4a9d-b510-b3a240197470",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T10:20:48.367Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5624abba-8cc9-499d-a8b7-d8e206c4a364",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T09:20:48.365Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:15daddb7-2444-4330-a62e-ef2d27de223c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T08:20:48.361Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0d50e09b-9572-49a0-b41a-3e607dc60e19",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T07:20:48.355Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:4da0ad5c-6d22-467c-a52e-319f4b0efc2d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T07:11:48.156Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6350eeb4-5cb4-4076-ba80-db08072072f7",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T06:20:48.347Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b377de7f-aab6-4460-83d1-8bc0159fc230",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T05:20:48.342Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:45c2d83b-52e1-4fe2-a7d5-4c3ef0223703",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T04:20:48.335Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0a1ce084-cc1e-49d2-81c4-475546a1dc2b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T03:20:48.333Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e25043bd-d305-4898-abef-19c80649f389",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T02:20:48.328Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:047c6374-4ca3-4a9d-addf-089e0ebebccf",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T01:20:48.323Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5f36201d-d67f-4bd1-aa58-819036257b76",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-04-01T00:20:48.317Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5de0b195-af91-4441-bf82-46cf44618f4e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T23:20:48.315Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:82f69487-e949-4cc4-b198-7efe8e9ddfde",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T22:20:48.310Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ac18d579-1749-4c6e-9829-e7f528445804",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T21:20:48.305Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3b65b2c6-8bbf-47ee-81f9-b78b9d1411d7",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T20:20:48.299Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c2cbd993-b130-454f-9ad7-a023f2792de5",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T19:20:48.294Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:88ab7739-b776-4e04-8688-109a140da1e2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T18:20:48.289Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e9abb69e-9f44-49d7-b445-c4d9253fb224",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T17:20:48.154Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:588f0c5f-be44-4b56-b55b-5d286933c032",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T16:20:49.148Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:30d1486f-1b9e-46cc-8b3b-3076c9f4243e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T12:30:44.594Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:84cdeeee-ad0f-41d1-9968-b425a3503257",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T09:21:40.406Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:120f73a4-5b82-4331-99c6-b937bb54d1fd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T08:21:40.403Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a924a25c-051d-41c6-bd0e-4eb9f53d516d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T07:21:40.400Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:2aa2cd6a-49a8-4baa-99c1-8e10ef12939c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T06:24:36.261Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:da8997f8-1a7a-44a4-98e5-1ac38c529e17",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T06:21:40.397Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:884d683b-1611-470d-8319-3a8d48c7fba8",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T05:21:40.394Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:d2e36ec7-04bf-406c-b677-8462bae6c2af",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T04:52:17.684Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c96cdca4-0b7d-45b8-b778-a4007172ce58",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T04:21:40.370Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c64ee8ef-5a45-450c-9ace-3f011fe616be",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T03:21:42.211Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0518023a-555d-40ab-9cf1-e2f6c7209f0e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T01:40:55.229Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:28b1aefb-3750-48d9-b8d9-722850a9a2c5",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T01:29:56.854Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:af3557f3-dbf8-440e-b69a-de088a564b50",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T01:29:34.779Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7ac09088-d7b8-4415-b79a-3ec4f074b512",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-31T00:40:55.226Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e4fb8117-8e6c-46a9-bb9b-95f85e2867c0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T23:40:55.221Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:180b478d-267e-4d59-811f-e756c8f95d16",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T22:40:55.218Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e9b1ba96-fc1d-42d9-bece-6aa296a7f0df",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T21:40:55.214Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:50b1f727-dfda-46cb-89c3-bb1a93718394",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T20:40:55.211Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:64cfa847-9eaa-45fb-9e57-4ac52745a816",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T19:40:55.210Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9b75e78d-0efd-4b1d-9a9e-13932ef2b0c4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T18:40:55.206Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6be5644e-9456-4e7c-ad81-64f27630e43a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T17:40:55.204Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:aa624359-77e9-43ec-be87-b46058c798e4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T17:15:30.099Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:8c299599-0188-400a-89b5-32fa757e68d3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T16:40:55.202Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f9adebd5-1c6c-43c1-927d-fc2ed7cb3fd3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T15:40:55.198Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:c460f6f4-85fd-4cfc-bd73-a9eda7bd9e1e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T14:45:59.705Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:461972cd-acc3-42fc-bc56-f757ada27303",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T14:40:55.195Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d9077a05-ad41-480b-9ed7-ba53084d0b53",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T13:40:55.192Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2d3c9d67-2dcb-4de7-9dec-380593b2a205",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T12:40:55.189Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:19d9db5d-8ce9-47ff-8fc3-7e47f05b3624",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T11:40:55.187Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:85e8108b-49a4-4b84-800a-168362dcd56b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T10:40:55.184Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f17e135b-068f-4628-bd39-c17178c284a0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T09:40:55.178Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:32433d38-f23d-40ba-80a0-624a167903a5",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T08:40:55.179Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1697d402-4869-4655-af77-62a2f67d3c49",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T04:06:54.812Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e30c82f6-624e-431f-adf8-f23beb3f3db6",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T03:06:51.970Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:cbf3e0cf-c320-476f-a1e0-4e1c0b0bf01d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T02:06:49.643Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2db1c1b2-7386-4d50-8719-dccc1767cc60",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T01:06:47.430Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:63891c7c-9162-43d3-8a55-24f19e857f8a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-30T00:06:45.250Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5ccf9cd9-2b15-496c-b509-96f9ebf313e3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T23:06:42.879Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ed80b4ce-7a88-4e6c-b314-c4f708111fba",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T22:06:40.885Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b82a7c61-a0e2-49c7-a761-d5f8ee70a063",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T21:06:38.886Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d5d37987-9b9d-4fcb-ae61-0e845dff56fb",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T20:06:38.879Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f8eef7bc-6e40-462f-88cb-50fff4e73f8c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T19:06:38.877Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:281ec3b5-f9d6-45b9-8ab9-f91f86e721b0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T18:06:38.874Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:dbc8a415-9b57-4a6a-b953-62c506806072",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T17:06:38.879Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:d939437d-ef8c-488c-ba7f-fa43f6d940a4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T17:01:30.945Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:4c3ea147-53c2-4e97-9feb-89f5c58046e9",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T16:56:11.826Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f1e4dd7c-75d8-43bb-8274-7d8f32fd14eb",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T16:06:38.864Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:61dcc02a-400a-4ca1-abc6-2491df2633ab",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T15:06:38.859Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a4ba14e1-d156-458f-8610-f428d39ab660",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T14:06:38.857Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1c6bee79-ffd4-4194-960d-5d5abd0436c6",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T13:00:54.114Z",
+      "state": "running"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ad577f8d-b19b-4276-a507-3b2a959cee8d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T10:58:54.240Z",
+      "state": "running"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5f1dae97-5c10-48c3-b0be-6acb5144b28c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T09:13:10.027Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:88080a32-9145-4dd5-9627-084db3b9c9bd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T07:36:28.992Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:300900af-ea58-4aef-a31c-239c47f0e3c3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T05:51:04.602Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9af05c9a-7570-4835-96c1-71d3070b90dd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T04:39:49.118Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1d961b21-fa1c-441d-9726-5ff803d78552",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T03:39:49.087Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:324be734-b915-400f-a298-2b419b4c97a4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T02:39:49.082Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0dd9312f-0fdd-4f76-b54d-4446c31fee00",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T01:39:49.551Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9eab4e2b-e3e1-4f8f-9e52-330abc3f207d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-29T00:39:45.654Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:86e77628-ac35-4297-949e-b459690fb4d4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T22:21:42.621Z",
+      "state": "running"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:6cbe6bb6-acfc-45f8-8fb3-01699201e48b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T20:18:29.326Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5847dd93-546f-4111-b5f6-59f3621782d5",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T18:00:32.951Z",
+      "state": "running"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:932c195a-535e-4012-9154-bc5c2f439d07",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T15:58:07.498Z",
+      "state": "running"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:07897560-d62c-4dac-891e-0fae2613db9f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T13:56:08.646Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:238b00c8-1058-4328-83e2-93a83bd0d2f6",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T11:54:08.812Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d11b66eb-0039-4319-8117-cab28a1202bd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T09:07:08.418Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3ce5c522-5080-4023-9de9-268230aca2c0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T08:06:38.876Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c7427e4b-e2f3-4c5a-bad4-23b4e66b85ef",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T07:06:38.866Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:84d5cdab-5907-44d6-b988-6fab3bf7a5fc",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T06:06:38.854Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fdd47430-5eb9-4633-a0df-2290cdcb1e1c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T05:06:11.541Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:751258d1-27ea-4878-8413-b77e3f698dfd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T03:45:29.557Z",
+      "state": "running"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e00454f8-13ff-47ce-a236-979287809dc0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T01:28:08.093Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b23304f2-3bcd-4421-8ef2-ec4701c6a3cf",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-28T00:28:08.088Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:069229a0-2b8c-488c-93c3-9194bf8aca8f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T23:28:08.079Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:879bd602-a1e2-4603-8ebf-d9ba7b4da37b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T22:28:08.076Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:11139948-5ca1-47f7-94fb-c9a4b3342a99",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T21:28:08.068Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e35308c4-28fc-4ec7-996c-644498d1b71d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T20:28:08.059Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:716a7dc9-6eaa-4e2a-9657-e326296be817",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T19:28:08.058Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:subagent:c11e2a26-a984-46aa-bc0b-6a2c7c44f374",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T18:53:07.072Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4a60fbc1-4a37-48be-9fae-80aa9f5977cd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T18:28:08.049Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:45145de0-0cb8-4261-a147-368fc956ca2a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T17:28:08.047Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:318cc925-ec17-4dc2-b44a-0439333c70c0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T16:28:08.042Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:23fb41d4-5d01-464a-bb0c-7f4de785192a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T15:28:08.035Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:11a2be95-7769-4dcf-a78e-5e50c88dfe99",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T14:28:08.032Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c3db4e56-ac99-4a0b-b946-6b11904c219c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T13:28:08.028Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b9bebb58-6571-449b-ab01-b4c43b821028",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T12:28:08.022Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:17c809b7-12c1-4fd8-b0d1-62b421e20a8a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T11:28:08.077Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:dfdf0a3f-9c5a-4373-a2a5-dfd07e36396f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T10:16:54.849Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d180d875-0a41-487b-898e-0a6bf4405011",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T09:16:54.844Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1b3649f6-495b-472b-96c0-8559a7e21ebe",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T08:16:54.838Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a7cd49e4-3258-4b69-8865-84a22120bfe0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T07:16:54.833Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3af97c0c-f346-494d-9ae0-557db23b0a0a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T06:16:54.827Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:43d54a38-0578-4021-81c9-7ca616a46e26",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T05:16:54.820Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b77f3411-94ca-4bda-b46d-d8d2fc054dfd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T04:06:38.867Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a1f25e94-d9ef-4861-9290-87efad714918",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T03:06:38.857Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b97cf920-9d6f-45a9-8c8b-12c80fa74a04",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T02:06:38.855Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9e5c5f57-48d4-471c-bfc1-219725ab9756",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-27T01:37:14.161Z",
+      "state": "error"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4b68b7cf-5f01-4af8-b35f-086ee1ffcc26",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T23:34:35.953Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0da909a3-081a-4633-97c0-fd373f1aa2ed",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T22:34:35.948Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5a357872-b5c9-4343-8ebc-e3e6299887c4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T21:34:35.941Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d254c4e6-248d-495d-ba22-19936229f5ba",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T20:34:35.927Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5c3d1f4a-5f97-42d3-bdf2-10be8c8c8984",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T19:34:35.918Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:513181d9-5982-4d1e-bff5-87b43539cd63",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T18:34:35.903Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:131b61d4-266f-4eda-9343-7f379182606d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T17:34:35.898Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:893a64a8-99a5-490e-92be-940e34f9c420",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T16:34:35.890Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a2932fef-6483-4baf-8c91-e9c90665334a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T15:34:35.869Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b1f4f9c3-ef3a-4242-b058-caf4d0f28f33",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T14:34:35.865Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:612ecf4a-7cb3-4fdb-ae5a-aa48c464f28a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T13:34:35.859Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:60e71bbe-e868-472d-8b6b-979a96c22395",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T12:34:35.855Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b0ff1695-1a1a-4c0b-b9b4-8c665c1d02e3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T11:34:31.227Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:68ec0056-4e26-4d78-bdcd-44e92671b861",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-26T10:34:27.499Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2571bbeb-8507-4ba5-a91a-b901a4657b36",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T13:34:18.657Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b28e8bcb-d3cd-4046-9f5c-31823766ff40",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T12:34:19.476Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7fa063b0-f132-483e-a6cf-963cdd7cf2ef",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T11:34:18.124Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f558bb7c-74e9-4fbf-a2fb-27c07bb2a900",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T10:34:18.099Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3d52248f-157e-4fdc-a881-f904846d7d3f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T09:34:18.084Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:00bf5dd7-1a31-4ecb-a73d-b3ea8b739b40",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T08:34:18.074Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f76ce2ab-0f5b-433f-96ee-beca224bc0d3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T07:34:18.092Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d4549fec-2ade-4896-9619-e093588f2340",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T06:34:18.042Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5db68765-d7ab-4e94-8902-448c33fe2bdd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T05:34:18.040Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fb7a0bae-1bc5-4176-8f49-73a4bf246fac",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T04:34:18.034Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3ff55892-049a-4329-a16c-b45f92df9f9c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T03:34:18.029Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d3130421-ff06-49a8-9b5d-1f6fd23ee0a4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T02:34:18.026Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:de56dbcb-a35c-4be0-848f-b26cd3499a0d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T01:34:18.026Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c444345f-6106-4c2f-babf-1bbfeaa18298",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-25T00:34:18.018Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fa3c28bc-578f-483a-aec4-d31331090e19",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T23:34:18.010Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:13cf2f54-c638-4d48-8a4c-5b542829e0b2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T22:34:18.003Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9d2bcc85-f839-4cc2-a0b8-469c356a198d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T21:34:17.999Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:10392175-cbaa-45b8-887d-32bc72ee0f98",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T20:34:17.991Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e946d73e-6562-4660-9ef7-c2a03fd7d73c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T19:34:17.987Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7c21833f-83a2-43fa-8f59-3401f99734a4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T18:34:17.981Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ad8640e5-1061-4408-ad64-943e1d1cd975",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T17:34:17.976Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0cd2c461-f3ff-4e26-9738-b28d7c0a7e6a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T16:34:17.980Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ca0db78a-46b7-435c-ad5b-9265618dd74b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T15:34:17.949Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4e83d191-8826-4169-b0e0-bee1988aef26",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T14:34:17.944Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:af69f8ee-d97a-471f-b48d-da94782bcf47",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T13:34:17.938Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:07c8ccf8-eaae-4175-ad88-55d4905a86df",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T12:34:17.929Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:de4b2999-8ba6-46dd-8122-33e83eeab613",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T11:34:17.939Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a1f9cb18-6b1a-4191-b062-8303cdd33dcf",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T10:34:17.919Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9075070e-21ab-4fcf-b451-55fc5a0dd05a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T09:34:17.910Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e6e04e31-ccf1-4642-ac94-88469ec21334",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T08:34:17.930Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a5437404-9b32-4f47-b56c-215406ca4664",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T07:34:17.901Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b95d1d82-6185-44dd-ab6e-121626a788c8",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T06:34:17.893Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e3cd9e93-6851-4fda-9225-a1632b771bf6",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T05:34:17.890Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ed6db1c7-38f9-4a22-a41a-54c47dff9d01",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T04:34:17.883Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:cf553fbd-f9b3-4bbc-be8a-8e78ecc4320c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T03:34:17.876Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:dad9b2f5-42db-4074-ad87-f6a6025afc0f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T02:34:17.867Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2da27c29-fbea-42f2-a789-22ad887e6280",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T01:34:17.859Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:39a52ed9-64f6-4c40-a48a-4da1a16bcf00",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-24T00:34:17.854Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7003ddb1-44f8-49f2-9045-5d34c8b25272",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T23:34:17.845Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:76c66e5b-dad1-41e0-84b8-0c9b2cba0d28",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T22:34:17.833Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c957c0f9-4b36-44c7-ae54-ea1922bcef77",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T21:34:17.823Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:de3de8ba-2f56-47de-b033-3618e6e888c7",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T20:34:17.814Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ddbda40f-0fcc-4541-8e6b-3d38b7e4ed50",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T19:34:17.807Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:679f84d5-0354-407c-a8f0-78ea1b60da22",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T18:34:17.801Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b75acdfb-9b81-412b-89cd-e0faa5710329",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T17:34:17.791Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4022c159-8fd5-43cc-94e7-47a79589ee14",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T16:34:17.783Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:52c86944-64ae-4570-ad3f-cab6dd7e302e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T15:34:17.778Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9e8bbada-2836-4bb0-8faa-33218f6c7f59",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T14:34:17.769Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c3be846a-efd0-48ee-a294-13f632610cc2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T13:34:17.767Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e6845634-23ed-40c5-a847-630ccad0a086",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T12:34:17.744Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d879ab3f-ea48-4c12-9cc1-eb8b048e6d7c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T11:34:17.741Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7c3df786-750f-4354-96fc-b3af978ccf49",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T10:34:17.734Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b413d25e-8ea7-4cae-a9a2-c95129cef447",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T09:34:17.730Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1c0160e4-e3ca-4cc0-8cb5-0738f799f1f8",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T08:34:17.728Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:564cb38b-ec19-4590-a3c9-09c03d77230e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T07:34:17.723Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2f425b99-1bf8-4a8a-b887-a7bd5340a7f2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T06:34:17.732Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:bac6787c-d724-47dc-82b0-2b43d5f75c6f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T05:34:17.708Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0163868b-2c0e-47fa-ab88-5d6b18c3629e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T04:34:17.709Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:63d515a3-3430-4a99-8943-f56b9b739fa1",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T03:34:17.693Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:92aa81c1-4e91-42fc-890e-38ab1a77e89c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T02:34:17.680Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:958d96d3-e9db-49ae-b3ee-97dfb8c59f3b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T01:34:17.676Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:027a3da6-0317-4db2-9882-1a7156080aac",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-23T00:34:13.641Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:23871380-3096-4898-8bbb-aa912c22c3b2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T23:34:09.727Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:30817570-ec4f-493a-a5a8-c105ebcae493",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T22:34:05.732Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fdd90892-5728-4128-8fd8-427f81a73db8",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T21:34:01.748Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e750cadd-2c6d-41dc-bec2-2497f2438f58",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T20:33:57.713Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:de8be221-1d29-4f1a-80f6-2f594094642d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T19:33:53.766Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:cb5c0b29-d31d-4c6d-a45a-43ad9fc90e90",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T18:33:49.755Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5bb3a2a3-3818-47cc-b8ce-7cbd12d081b0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T17:33:45.490Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7770a229-ccca-4d51-a83c-6f18abccafb7",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T16:33:45.472Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1e33ad33-39ad-463c-9fd3-ab8a459ec18d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T15:33:45.430Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4213fc22-c23c-43da-8bc3-a1862449e59e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T14:33:45.416Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b5558451-d14a-47fd-bee5-c0acd5041b14",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T13:33:45.410Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3d08e3c7-bd0b-4bc7-8d4d-3df3698b12a5",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T12:33:45.386Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:86fcccd1-877a-4ac6-92ba-c5f0cff626e9",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T11:29:07.616Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f8618cf9-d42f-485d-819f-700e5161b645",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T10:17:36.319Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0f7741d3-5e8f-4f29-8abe-30002e353988",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T09:17:36.292Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:351dd918-f20f-4352-bad6-c76681749296",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T08:17:36.250Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a4c2b461-6742-47e5-8d82-abe5b83706ad",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T07:17:36.235Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:8739cf97-e76d-4e37-b2bd-52210b919704",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T06:17:36.233Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f23681ca-69f5-4e0d-997f-737727389a97",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T05:17:36.223Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e5b80872-9ada-4910-864f-366531b0fd91",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T04:17:36.219Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2eefc832-cc16-46fa-8ac9-c3ddfc23ee4a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T03:17:36.216Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fa013798-856e-4775-af8c-161af82e1ada",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T02:17:36.204Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5ec7d528-84b0-4673-9c2f-3a5c9125fa83",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T01:17:36.196Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c773b71a-a441-435f-a68e-3b33bb831c04",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-22T00:17:36.188Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:317bdaf1-86da-45a3-a85d-c49b61a62b9a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T23:17:36.181Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:177dc5ff-5dbd-4e47-8ecb-e3cf51dbca21",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T22:17:36.167Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:66945d70-1a33-4fa4-bda1-15d65e7af941",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T21:17:36.160Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e97a30b8-a234-4c65-b70e-d4297f5747c5",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T20:17:36.157Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a8c470ed-453d-46af-809a-9ba8ac0be889",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T19:17:36.158Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:72ad52c3-cbad-438f-9dc7-a0a66f7822ac",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T18:17:36.144Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5704dcef-8589-439f-b50b-658055f9ad4a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T17:17:36.129Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0d9e3e7a-be0d-4cd1-b830-38b9ee3629b0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T16:17:36.124Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c1cb3e4c-5038-4460-8b4b-58a79b7dfc92",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T15:17:36.122Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a62b86af-daed-42c4-a489-2078e3958e36",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T14:17:36.110Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:817f6bc6-d7c1-47be-b54b-0d11b688264a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T13:17:36.105Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2c799d1c-1fc2-4ebe-878b-07565f6e3e32",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T12:17:36.103Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:94d24745-32f2-4774-bab2-7d25f49a4f4f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T11:17:36.093Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a5fd88be-fb74-430d-8446-e8a3a64860cf",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T10:17:36.089Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5907c89b-e704-4a48-9185-916d7dd0883a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T09:17:36.079Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7eeb2ec2-c576-4aea-b6db-a146b4fb0982",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T08:17:36.065Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:aed1d2d9-96d3-4b27-8fbd-2babb5dcba57",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T07:17:36.048Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3eebec8f-3766-454a-94a4-ec1dd4cd085b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T06:17:36.032Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1c768278-a19d-4b6c-aa60-08eab24b23b0",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T05:17:36.016Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:db088619-9b92-4911-b3de-fdb0148bb84e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T04:17:36.000Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:410f9f0e-54ee-4b4a-bd8d-47dc8d584e53",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T03:17:35.974Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ce43f401-b77a-4a16-8dac-25b9ee4a2f17",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T02:17:35.965Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d02505e5-0b85-404b-8bb0-a2babb45fac2",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T01:17:35.960Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9d4770b5-c68c-468e-8a07-4a106b454075",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-21T00:17:35.950Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:323f8ff5-5e20-4b6c-b4d6-b452a838101b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T23:17:35.931Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:307301e0-4a84-4786-9f2f-51cc675366ae",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T22:17:35.912Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:40393e0a-fbb3-40b5-9002-835fa98bb0a6",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T21:17:35.899Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:68a7225c-1641-41d4-aaeb-812182546996",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T20:17:35.885Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:677f532c-40d9-4359-8cf6-a96bd692f289",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T19:17:35.861Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3950ab0b-dbe1-4e91-9411-432208298b02",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T18:17:35.839Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:31bafeef-4647-44a1-91f7-9b4145110c1f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T17:17:35.824Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c103576f-0199-43e7-a208-3517cef54cff",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T16:17:35.814Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:945ab07f-108e-49ce-8e48-c6a38942b421",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T15:17:35.794Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d6afba04-1445-483c-9fed-e04c91b7d0cf",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T14:17:35.784Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c1a62682-be0a-468e-843c-70f2d3e4a65f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T13:17:35.777Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:954221ed-85d6-4bd0-82e7-5b811a60377e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T12:17:35.752Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0947efc6-ced6-42a4-9f6f-d259807638d3",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T11:17:35.740Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1b518c1e-f84f-4ee8-82c0-bafc16e82b0a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T10:17:35.720Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e370e5d9-edd1-45c2-941f-b2d2684871ea",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T09:17:35.716Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:981d2074-6b2c-4a37-afb4-f9d45b3fb7a4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T08:17:35.696Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4c490d97-83df-4ef2-8538-b9ef99ac33c8",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T07:17:35.661Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:db69eb49-5f38-4758-a9f5-aca4e11c7cdc",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T06:17:35.678Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fa02fa92-e297-4779-ae7a-94c2f79e6ce4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T05:17:35.641Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ffd29106-5811-4087-a042-71c47cf2b9cd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T04:17:35.622Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:def5eb25-6105-43aa-bd21-f35a68574a46",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T03:03:51.526Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:a6852eae-538b-4f55-afbf-f135deef1ee5",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T02:03:51.515Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:00a638f6-8838-4167-a921-3b791ecdab08",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T01:03:51.511Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:5cd556fc-940e-49ca-86db-09951f3f3bfd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-20T00:03:51.500Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:682eb183-916c-4deb-afe5-627448d14a75",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T23:03:51.491Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0ef060cf-5a87-4a96-969e-f8b52ff86dea",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T22:03:51.492Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e0aeb8bc-f15d-46c1-86ab-da46684b68a6",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T20:50:47.696Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:56895a9e-16c1-412f-895a-c82c208df6c8",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T13:06:39.010Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4dee79c0-d815-44c6-871a-91fe00e3810a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T12:06:39.003Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e05081d1-b4d4-45e8-b930-96d70b4211c4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T11:06:39.003Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:25ed5845-2fcc-46b2-845b-77d0f40f4868",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T10:06:39.003Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2b57e0c6-e8ad-452e-bbee-3485fa797d8e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T09:06:38.982Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9753f166-aeb3-4815-b5c5-f81bc4ecaa8b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T08:06:38.980Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:dacf571d-6e93-492e-a5db-701daa5f2455",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T07:06:38.969Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b0f4bc62-32fc-4ad1-8533-373693c477c4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T06:06:38.965Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:efc7dea0-cf7b-4568-af19-62914e6dcbb6",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T05:06:38.956Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:632d7dbc-c6eb-4bf4-bc57-8a5a28020016",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T04:06:38.951Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:d3a3927c-6a70-4cef-bfa8-88d4098c229e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T03:06:38.950Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:9f10f63f-ad40-4432-8a54-55ca293326be",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T02:06:38.940Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2b21de16-178c-4b44-b731-9906672ad156",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T01:06:38.933Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:66880bf1-4657-4e04-9bd5-6ede3c160869",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-19T00:06:38.935Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c857b2b3-3bdf-46e4-9a60-856ba698efb4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T23:06:38.925Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:2d045913-9987-47d0-a458-354eb5884d6d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T22:06:38.920Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c41f6b6a-a013-49b1-bb65-6927262e374d",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T21:06:38.915Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:80e5bb87-362f-4790-ab78-e55d125c33aa",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T20:06:38.908Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b8188ad5-c954-4fd7-a796-7882e51f31ef",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T19:06:38.907Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ace2ad20-9972-4534-9d01-72d404ddf6e4",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T18:06:38.903Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:c88731fe-dede-4628-812a-e20410148cc1",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T17:06:38.897Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:e0cfca1b-1089-4913-aec6-3815e50c507a",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T16:06:38.894Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:1b45afec-e260-4fdb-b606-fd0277ddd30f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T15:06:38.900Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b349146e-67f9-41c2-b143-39c4cd723a8f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T14:06:38.877Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:8ba39e79-2c2c-4ccb-a57f-6e382872dd3b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T13:06:38.872Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4d1b9ffe-cfcd-4fba-b7ed-138bc7d02fbd",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T12:06:38.865Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:49bdfc29-f7f9-49e6-9faf-506917204c44",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T11:06:38.868Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:38aec152-5930-4ae7-81d9-9717d1740246",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T10:06:38.858Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:940540ee-fed8-4a88-a5a0-b65e0110b61f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T09:33:18.719Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:3b6c471b-fb91-4e85-a487-9984bb2f976f",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T08:06:38.908Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:4c2bf3e3-1874-4091-af69-be2f7dc15847",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T07:06:38.896Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:fdfc3753-c76d-47cf-93ea-32621582694c",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T06:06:38.890Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:7bd0a69f-ef01-465f-bd6e-01bc45437822",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T05:06:38.885Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:034cdc60-d3f0-4565-ab29-ed3dcf78ec0e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T04:06:38.874Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:b423c2cd-d615-45bf-92c2-3ad486be23bb",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T03:06:38.864Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:f47f3059-3513-4188-b242-7473d440de0e",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T02:06:38.861Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:58daadc6-dbbc-4781-98fe-78fa17ddd296",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T01:06:38.860Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:ab246927-0500-40ec-8e25-8ffacfdd686b",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-18T00:06:38.860Z",
+      "state": "idle"
+    },
+    {
+      "sessionKey": "agent:dev-hephaestus:cron:f790ca31-babd-42bf-9e11-79985a3507f0:run:0f776bd0-d415-44c5-936e-9ef417471820",
+      "agentId": "dev-hephaestus",
+      "lastMessageAt": "2026-03-17T23:44:54.498Z",
+      "state": "idle"
+    }
+  ],
+  "projects": {
+    "projects": [],
+    "updatedAt": "1970-01-01T00:00:00.000Z"
+  },
+  "tasks": {
+    "tasks": [],
+    "agentBudgets": [],
+    "updatedAt": "1970-01-01T00:00:00.000Z"
+  },
+  "budgets": {
+    "policy": {
+      "defaults": {
+        "warnRatio": 0.8
+      },
+      "agent": {},
+      "project": {},
+      "task": {}
+    },
+    "issues": [],
+    "summary": {
+      "total": 0,
+      "ok": 0,
+      "warn": 0,
+      "over": 0,
+      "evaluations": []
+    }
+  },
+  "exceptions": {
+    "generatedAt": "2026-04-12T09:17:10.842Z",
+    "blocked": [],
+    "errors": [],
+    "pendingApprovals": [],
+    "overBudget": [],
+    "tasksDue": [],
+    "counts": {
+      "blocked": 0,
+      "errors": 0,
+      "pendingApprovals": 0,
+      "overBudget": 0,
+      "tasksDue": 0
+    }
+  },
+  "exceptionsFeed": {
+    "generatedAt": "2026-04-12T09:17:10.842Z",
+    "items": [],
+    "counts": {
+      "info": 0,
+      "warn": 0,
+      "actionRequired": 0
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "halls": [
+    {
+      "hallId": "main",
+      "title": "Collaboration Hall",
+      "description": "The shared control-center group chat for task discussion, assignment, execution, and review.",
+      "participants": [
+        {
+          "participantId": "dev-hephaestus",
+          "agentId": "dev-hephaestus",
+          "displayName": "dev-hephaestus",
+          "semanticRole": "manager",
+          "active": true,
+          "aliases": [
+            "dev-hephaestus"
+          ],
+          "isHuman": false
+        },
+        {
+          "participantId": "mail-lab-hephaestus",
+          "agentId": "mail-lab-hephaestus",
+          "displayName": "mail-lab-hephaestus",
+          "semanticRole": "planner",
+          "active": true,
+          "aliases": [
+            "mail-lab-hephaestus"
+          ],
+          "isHuman": false
+        },
+        {
+          "participantId": "news-lab-hephaestus",
+          "agentId": "news-lab-hephaestus",
+          "displayName": "news-lab-hephaestus",
+          "semanticRole": "coder",
+          "active": true,
+          "aliases": [
+            "news-lab-hephaestus"
+          ],
+          "isHuman": false
+        }
+      ],
+      "taskCardIds": [],
+      "messageIds": [],
+      "createdAt": "2026-04-12T09:04:03.004Z",
+      "updatedAt": "2026-04-12T10:03:40.411Z"
+    }
+  ],
+  "executionLocks": [],
+  "updatedAt": "2026-04-12T10:03:40.439Z"
+}

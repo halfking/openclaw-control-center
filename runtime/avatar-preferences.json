@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "updatedAt": "2026-04-12T09:54:43.661Z",
+  "agents": {
+    "dev-hephaestus": {
+      "mode": "agent",
+      "updatedAt": "2026-04-12T09:54:43.661Z"
+    }
+  }
+}
